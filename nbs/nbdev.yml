@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "solveit-test"
+  site-url: "https://heivers.github.io/solveit-test"
+  description: "nbdev example solveit"
+  repo-branch: main
+  repo-url: "https://github.com/heivers/solveit-test"
